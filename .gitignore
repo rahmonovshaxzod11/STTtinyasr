@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Modellar birinchi ishga tushishda avtomatik yuklanadi
+models/
+*.gz
+*.tzf
+*.onnx
+*.tpar
+
+# Quriladigan fayllar (tayyor kutubxona bin/ ichida turadi)
+tinyasr/
+target/
+
+# Tizim fayllari
+.DS_Store
+Thumbs.db
